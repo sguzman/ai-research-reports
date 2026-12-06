@@ -1,5 +1,5 @@
 schema_version: 1
-updated_at: '2026-12-06T07:46:54-06:00'
+updated_at: '2026-12-06T08:03:21-06:00'
 editorial_baseline_commit: 95875fed7b2687c3ef5e19d21e17529302133298
 baseline_article_packages: 115
 packages_changed_since_baseline: 32
@@ -10,7 +10,12 @@ rules:
   article_changelog_required_on_every_package_change: true
   publication_gate: 'ready/published + draft false + approved profile + article changelog + reviewed/not-applicable duplicate review; Marginalia derives only passing packages at build time'
 
-next_batch: []
+next_batch:
+  - type-theory-history
+  - complex-plane-culture
+  - report-elite-discourse-and-structural-critique
+  - united-states-of-empire
+  - selective-freudian-explanations-in-political-and-media-discourse
 
 articles:
   savonius-wind-turbines-comprehensive-design-diy-guide:
@@ -628,3 +633,48 @@ articles:
     voice: null
     blockers: []
     next_action: 'Retain archived source and relationship provenance; no publication.'
+
+  type-theory-history:
+    lifecycle: draft
+    work_state: queued
+    priority: P2
+    blockers:
+      - editorial classification and duplicate review unresolved
+      - substantive source and integrity review pending
+    next_action: 'Audit Russell/Church chronology, Curry–Howard scope, universe consistency, proof assistant history, citation and math rendering; check draft flag contradiction.'
+
+  complex-plane-culture:
+    lifecycle: published
+    work_state: queued
+    priority: P2
+    blockers:
+      - editorial classification and duplicate review unresolved
+      - substantive source and integrity review pending
+    next_action: 'Determine whether narrative is ordinary mathematical history or retired stylized writing after full body review; compare complex-plane-canvas; audit historical chronology and math rendering if active.'
+
+  report-elite-discourse-and-structural-critique:
+    lifecycle: complete
+    work_state: queued
+    priority: P2
+    blockers:
+      - editorial classification and duplicate review unresolved
+      - substantive source and integrity review pending
+    next_action: 'Require underlying corpus, sampling and coding evidence before retaining quantitative claims; otherwise label hypothesis and illustrative evidence; audit duplicate candidates and diagram/assets.'
+
+  united-states-of-empire:
+    lifecycle: complete
+    work_state: queued
+    priority: P2
+    blockers:
+      - editorial classification and duplicate review unresolved
+      - substantive source and integrity review pending
+    next_action: 'Separate empire analogy from federalism evidence; review comparative constitutional claims, civil-rights context, source quality and local assets; check related regional-folkways reports.'
+
+  selective-freudian-explanations-in-political-and-media-discourse:
+    lifecycle: complete
+    work_state: queued
+    priority: P2
+    blockers:
+      - editorial classification and duplicate review unresolved
+      - substantive source and integrity review pending
+    next_action: 'Separate illustrative cases from measured asymmetry, verify primary quotations and empirical inference, remove unsupported diagnosis, repair diagram and check related reports.'
