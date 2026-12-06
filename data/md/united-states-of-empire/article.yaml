@@ -123,6 +123,18 @@ slug: united-states-of-empire
 status: review
 editorial_profile: academic
 voice: neutral
+relationships:
+  related:
+  - lawyers-institutions-and-moral-order-in-the-yankee-nation-folkways-lens
+  - nations-right-wing-critique
+  - republican-administrations-as-the-enforcers-of-u-s-imperial-policy
+editorial:
+  duplicate_review:
+    status: reviewed
+    relationship: independent
+    disposition: keep-separate
+    canonical_slug: united-states-of-empire
+    rationale: Domestic constitutional allocation of authority and regional pluralism differ from professional legal enforcement, nationalism and external foreign intervention studied in related reports.
 subject:
 - Politics
 - History

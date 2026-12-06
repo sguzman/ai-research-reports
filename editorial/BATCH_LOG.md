@@ -4,6 +4,10 @@ This is the repository-level operational history of corpus cleanup. It complemen
 
 ## 2026-12-06
 
+### United States of Empire: source and duplicate assessment
+
+- Added historical and legal reference destinations; compared four adjacent report scopes and retained independent disposition with three related reports. Original unverified illustrations remain outside body. Exhaustive reference accessibility and full-text duplicate comparison not established. Preview pending.
+
 ### United States of Empire: substantive revision
 
 - Reframed imperial analogy as hypothesis, corrected constitutional and comparative distinctions, removed unsupported rankings, and preserved both unverified illustrations outside the body. Primary-source additions made; remaining legal and historical reference checks and duplicate review pending.
