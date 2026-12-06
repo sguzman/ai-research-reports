@@ -1759,7 +1759,7 @@ packages:
     - raw_diagram_source
   report-elite-discourse-and-structural-critique:
     title: Elite Discourse and Structural Critique
-    lifecycle: ready
+    lifecycle: published
     draft: false
     type: report
     editorial_profile: academic
