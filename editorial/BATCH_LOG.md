@@ -4,6 +4,10 @@ This is the repository-level operational history of corpus cleanup. It complemen
 
 ## 2026-12-06
 
+### Elite discourse: source and duplicate assessment
+
+- Recorded prior reference-accessibility audit, without treating candidate material as systematic evidence. Compared five adjacent report scopes; retained independent disposition and three related relationships. Non-deploying preview pending.
+
 ### Elite discourse: research integrity revision
 
 - Canonical recursive tree inventory found no accompanying corpus or coding records in the article package. Original DOCX retained. Replaced unsupported empirical claims with a hypothesis and proposed comparative research design, preserving the question and source leads without claiming measurements. Source verification and duplicate review pending.

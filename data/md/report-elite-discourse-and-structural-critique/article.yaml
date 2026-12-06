@@ -123,6 +123,18 @@ slug: report-elite-discourse-and-structural-critique
 status: review
 editorial_profile: academic
 voice: neutral
+relationships:
+  related:
+  - selective-freudian-explanations-in-political-and-media-discourse
+  - rebel-pmc-paradox-symbolic-rebellion-and-professional-managerial-embeddedness-in-left-liberal-insti
+  - conserving-radicalism
+editorial:
+  duplicate_review:
+    status: reviewed
+    relationship: independent
+    disposition: keep-separate
+    canonical_slug: report-elite-discourse-and-structural-critique
+    rationale: Tests the direction of structural explanations relative to the speaker; related reports study psychological attribution, symbolic versus material dissent, and movement incorporation rather than this coding question.
 subject:
 - Politics
 - History
