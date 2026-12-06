@@ -74,7 +74,11 @@ Use for serious essays whose purpose is to make an argument in a recognizable au
 - limited self-reference is allowed when structurally useful;
 - prompt/assistant residue, broken citations, accidental repetition, and infrastructure defects remain prohibited.
 
-### `stylized`
+### `stylized` (retired; archival classification only)
+
+**Policy effective 2026-12-05:** Marginalia no longer publishes stylized writing. Preserve existing bodies, assets, voice, and history; park packages classified `stylized` with `status: archived` and `draft: true`. Do not commission new stylized pieces, polish archived pieces as part of ordinary editorial batches, or relabel them solely to bypass the publication rule. If a subject warrants a new academic or argumentative treatment, treat it as a separately authorized editorial project with provenance. Restoration requires explicit owner approval.
+
+The following historical profile rules describe the preserved material; they are not a publication mandate.
 
 Use for essays intentionally written through a strong literary, philosophical, historical, or imitative voice—for example a Nietzschean critique.
 

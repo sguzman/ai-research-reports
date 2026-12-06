@@ -1,5 +1,5 @@
 schema_version: 1
-updated_at: '2026-08-22T17:27:00-06:00'
+updated_at: '2026-12-05T19:07:00-06:00'
 editorial_baseline_commit: 95875fed7b2687c3ef5e19d21e17529302133298
 baseline_article_packages: 115
 packages_changed_since_baseline: 32
@@ -40,7 +40,7 @@ articles:
     next_action: 'Resolve image provenance, run duplicate review, and inspect final rendering before any ready decision.'
 
   nietzche-math-critique:
-    lifecycle: published
+    lifecycle: archived
     work_state: done-for-now
     priority: P3
     profile: stylized
@@ -51,7 +51,7 @@ articles:
       - explicitly recorded independent/not-applicable duplicate review for the strict publication gate
       - migrated live delivery away from the legacy committed Marginalia copy to build-derived research publication
       - verified the deployed page at /research/nietzche-math-critique/ after the build-derived publication cutover
-    maintenance: 'Preserve the intentional voice; future edits must remain changelogged and continue to satisfy the canonical gate.'
+    next_action: 'Parked by owner policy on 2026-12-05; retain source unchanged, exclude from publication, and do not resume without explicit approval.'
 
   male-suicide:
     lifecycle: review
@@ -386,7 +386,7 @@ articles:
     maintenance: 'Verified build-derived deployment at /research/emptiness-of-deleuze/; preserve the source-audited conceptual distinctions on future revisions.'
 
   culture-gothic:
-    lifecycle: published
+    lifecycle: archived
     work_state: done-for-now
     priority: P3
     profile: stylized
@@ -408,7 +408,7 @@ articles:
       - reviewed the two Liberal Gothic siblings as related functional forks rather than duplicates and retained this package as the independent stylized essay
       - added a rich changelog, confirmed no local assets are required, advanced revision/version to 1.0.1 and legacy complete to ready
     blockers: []
-    maintenance: 'Verified build-derived deployment at /research/culture-gothic/; preserve the stylized/polemical voice and explicit empirical boundaries on future revisions.'
+    next_action: 'Parked by owner policy on 2026-12-05; retain source unchanged, exclude from publication, and do not resume without explicit approval.'
 
   the-u-s-post-world-war-ii-boom-1945-1975:
     lifecycle: published
@@ -452,9 +452,9 @@ articles:
     maintenance: 'Verified build-derived deployment at /research/american-conservatism/; preserve the four-layer founding distinction and historiographic boundaries on future revisions.'
 
   a-literary-non-technical-history-of-the-hilbert-p-lya-conjecture:
-    lifecycle: ready
-    work_state: ready-for-publication
-    priority: P1
+    lifecycle: archived
+    work_state: done-for-now
+    priority: P3
     profile: stylized
     voice: literary-analytic
     completed_work:
@@ -471,7 +471,7 @@ articles:
       - removed the inherited escaped numbered citation lattice, weak tertiary/popular sourcing, process narration, mystical filler, and repeated conversion of metaphor into evidence
       - completed duplicate review as independent/keep-separate with a-history-of-functional-analysis retained only as an operator-theory historical neighbor, added a rich changelog, confirmed no assets are required, and advanced revision/version to 1.0.1 and legacy complete to ready
     blockers: []
-    next_action: 'Allow build-derived publication, verify the deployed page, then record ready → published in canonical metadata.'
+    next_action: 'Parked by owner policy on 2026-12-05; retain source unchanged, exclude from publication, and do not resume without explicit approval.'
 
   moby-dick-as-yankee-self-aggrandizement-and-self-indictment:
     lifecycle: complete

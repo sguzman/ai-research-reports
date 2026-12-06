@@ -78,7 +78,7 @@ Rules:
 
 `ready` is the publication gate. The existence of a folder, DOCX file, Markdown file, or Hugo post is never publication intent.
 
-`ready` means the universal rules, the declared editorial profile, and required duplicate/relationship review have been satisfied. A `stylized` essay is not required to sound academic; an `academic` report is.
+`ready` means the universal rules, the declared editorial profile, and required duplicate/relationship review have been satisfied. The `stylized` profile is retired from publication: preserve such packages as `archived` with `draft: true`, retaining their original voice and body. Do not advance them to `ready` or `published` without explicit owner approval; see `EDITORIAL_STANDARD.md`.
 
 Duplicate, superseded, merged-source, derivative, and fork are relationship descriptions rather than lifecycle states. This keeps editorial maturity separate from provenance and avoids expanding publication logic unnecessarily.
 
@@ -104,7 +104,7 @@ Allowed initial profiles:
 
 - `academic`
 - `argumentative`
-- `stylized`
+- `stylized` (retired; archival classification only)
 - `personal`
 - `creative`
 
@@ -185,7 +185,7 @@ Marginalia may read canonical packages and derive Hugo posts. A publisher must:
 - never modify this repository;
 - never change `draft`, `status`, `editorial_profile`, `voice`, or document relationships;
 - publish only explicitly eligible states (`ready` or `published`);
-- never publish `archived` duplicate or merged-source packages through the normal research pipeline;
+- never publish `archived` packages, including retired stylized writing, duplicates, or merged sources, through the normal research pipeline;
 - preserve personal and non-generated Marginalia posts;
 - reproduce canonical local assets;
 - be idempotent;
