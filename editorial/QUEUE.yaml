@@ -686,9 +686,9 @@ articles:
     profile: academic
     voice: neutral
     completed_work:
-      - substantive integrity rewrite and operational coding design
-      - accessible commentary and adjacent academic records retained
+      - substantive integrity rewrite and proposed coding design
+      - retained commentary destinations and academic publication records checked
+      - independent duplicate disposition after four adjacent scope comparisons
     blockers:
-      - remaining source-specific verification and duplicate assessment pending
-      - publication preview pending
-    next_action: 'Verify retained source claims and compare adjacent reports before preview.'
+      - non-deploying publication preview pending
+    next_action: 'Validate publication projection and HTML before advancing to ready.'

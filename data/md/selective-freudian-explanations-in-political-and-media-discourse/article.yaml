@@ -123,6 +123,18 @@ slug: selective-freudian-explanations-in-political-and-media-discourse
 status: review
 editorial_profile: academic
 voice: neutral
+relationships:
+  related:
+  - report-elite-discourse-and-structural-critique
+  - formalizing-the-elite-xenophilia-hypothesis
+  - puritan-moral-psychology
+editorial:
+  duplicate_review:
+    status: reviewed
+    relationship: independent
+    disposition: keep-separate
+    canonical_slug: selective-freudian-explanations-in-political-and-media-discourse
+    rationale: Tests a distinct discourse-level hypothesis about psychological attribution; adjacent reports concern institutional self-critique, immigration incentives, historical genealogy or judicial outcomes.
 subject:
 - Politics
 - History
