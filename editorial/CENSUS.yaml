@@ -2081,7 +2081,7 @@ packages:
     - raw_diagram_source
   type-theory-history:
     title: 'From Paradox to Proof: The History of Type Theory'
-    lifecycle: ready
+    lifecycle: published
     draft: false
     type: report
     editorial_profile: academic

@@ -4,6 +4,11 @@ This is the repository-level operational history of corpus cleanup. It complemen
 
 ## 2026-12-06
 
+### Type theory history: production publication verified
+
+- Marginalia PR #7 eliminated hourly polling and pinned the approved canonical source revision. First direct production run 47683637479 succeeded; deployed revision file matches 6aa1ac1401fab4a48f8e2f25b304f829291338dd and article HTML contains expected title and timeline table.
+- Advance type theory history to published and remove from active batch. No body or asset changes; browser visual inspection not independently performed. Next candidate: complex-plane-culture.
+
 ### Type theory history: publication readiness
 
 - Marginalia preview run 47676114993 passed actual projection and Hugo compilation, producing 28,727-byte HTML with expected headings, a table and repaired reference destinations. This was automated HTML verification, not visual browser inspection. Temporary preview PR #6 closed without merge.
