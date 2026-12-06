@@ -11,7 +11,6 @@ rules:
   publication_gate: 'ready/published + draft false + approved profile + article changelog + reviewed/not-applicable duplicate review; Marginalia derives only passing packages at build time'
 
 next_batch:
-  - united-states-of-empire
   - selective-freudian-explanations-in-political-and-media-discourse
 
 articles:
@@ -668,18 +667,17 @@ articles:
     maintenance: 'Consult changelog; no active work. Proposed research remains unperformed.'
 
   united-states-of-empire:
-    lifecycle: ready
-    work_state: in-progress
-    priority: P2
+    lifecycle: published
+    work_state: done-for-now
+    priority: P3
     profile: academic
     voice: neutral
     completed_work:
-      - substantive academic revision, source review and independent duplicate disposition
-      - original illustrations preserved outside article body
-      - non-deploying Hugo preview passed HTML assertions (run 47705927137)
-    blockers:
-      - production deployment verification remains
-    next_action: 'Update Marginalia pinned source, verify production HTML and advance ready to published.'
+      - substantive constitutional revision, source review and independent duplicate disposition
+      - original illustrations preserved outside body
+      - production deployment verified against pinned revision and generated HTML
+    blockers: []
+    maintenance: 'Consult changelog; no active editorial work.'
 
   selective-freudian-explanations-in-political-and-media-discourse:
     lifecycle: complete

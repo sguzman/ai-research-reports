@@ -4,6 +4,10 @@ This is the repository-level operational history of corpus cleanup. It complemen
 
 ## 2026-12-06
 
+### United States of Empire: production publication verified
+
+- Direct deployment run 47706547738 passed; deployed canonical revision matches 8fd16efadd96499bfbe6f78916381ebb26f8e38e. HTML title, two tables and analogy qualification verified; legacy image references absent and all three preceding articles retained. Mark published and remove from active batch. Independent visual inspection and exhaustive reference accessibility remain unverified. Next candidate: selective-freudian-explanations-in-political-and-media-discourse.
+
 ### United States of Empire: publication readiness
 
 - Non-deploying preview run 47705927137 passed, producing 27,506-byte HTML with two tables, expected sections and reference destinations; legacy illustrations excluded and three previous publications retained. Preview PR #10 closed without merge. Advance to ready; production verification pending. Independent visual inspection and exhaustive external reference accessibility remain unverified.
