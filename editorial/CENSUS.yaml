@@ -2089,7 +2089,7 @@ packages:
     mechanical_flags: []
   united-states-of-empire:
     title: The United States of Empire
-    lifecycle: ready
+    lifecycle: published
     draft: false
     type: report
     editorial_profile: academic
