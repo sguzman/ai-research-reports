@@ -11,7 +11,6 @@ rules:
   publication_gate: 'ready/published + draft false + approved profile + article changelog + reviewed/not-applicable duplicate review; Marginalia derives only passing packages at build time'
 
 next_batch:
-  - type-theory-history
   - complex-plane-culture
   - report-elite-discourse-and-structural-critique
   - united-states-of-empire
@@ -635,17 +634,16 @@ articles:
     next_action: 'Retain archived source and relationship provenance; no publication.'
 
   type-theory-history:
-    lifecycle: ready
-    work_state: in-progress
-    priority: P2
+    lifecycle: published
+    work_state: done-for-now
+    priority: P3
     profile: academic
     voice: neutral
     completed_work:
-      - substantive academic revision, source repairs and independent duplicate assessment complete
-      - non-deploying Hugo preview passed automated HTML assertions (run 47676114993)
-    blockers:
-      - production deployment verification remains
-    next_action: 'Verify deployed HTML and advance ready to published; then remove from active batch.'
+      - academic revision, source and duplicate review, and non-deploying Hugo preview complete
+      - production deployment verified against pinned source revision and generated HTML
+    blockers: []
+    maintenance: 'Consult article changelog for editorial history; no active work.'
 
   complex-plane-culture:
     lifecycle: published
