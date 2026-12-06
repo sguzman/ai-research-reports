@@ -4,6 +4,11 @@ This is the repository-level operational history of corpus cleanup. It complemen
 
 ## 2026-12-06
 
+### Type theory history: references and relationship assessment
+
+- Added direct historical references, corrected the self-application wording, and aligned abstract and summary metadata with the revised body.
+- Recorded independent/keep-separate after screening the corpus and inspecting neighboring category-theory and homological-algebra topics and outlines. Keep in review pending link and preview verification.
+
 ### Type theory history: substantive review revision
 
 - Reworked the inherited survey into a source-linked academic history, corrected overclaims about consistency, inference, Curry–Howard, univalence and verified systems, and removed duplicate citation exports.

@@ -6,7 +6,7 @@ Type theory began as an attempt to regulate the formation of mathematical expres
 
 Russell's paradox exposed the danger of unrestricted comprehension in naive set theory. If every predicate determines a set, the predicate of not belonging to oneself yields a contradiction. Russell's 1908 theory of types restricted the formation of expressions; its ramified hierarchy also distinguished orders of propositional functions. Whitehead and Russell developed this approach in *Principia Mathematica* (1910–1913), using the axiom of reducibility to recover mathematical reasoning restricted by ramification.
 
-Church's 1940 formulation of simple type theory used the typed lambda calculus to express higher-order logic. Simple types can be built from basic types using function types. A function with domain A and codomain B accepts terms of type A and returns terms of type B. The expression applying a function to itself is not generally typable in the simply typed calculus.
+Church's 1940 formulation of simple type theory used the typed lambda calculus to express higher-order logic. Simple types can be built from basic types using function types. A function with domain A and codomain B accepts terms of type A and returns terms of type B. Self-application of a variable to itself is not typable in the simply typed calculus.
 
 The restriction blocks particular paradoxical constructions; it does not establish consistency for every imaginable typed theory. Consistency depends on the precise formation, introduction, elimination and equality rules, as well as any added axioms. The history of dependent type theory supplies an important counterexample to the stronger claim that typing alone ensures consistency.
 
@@ -56,7 +56,7 @@ Lean and Rocq belong to this broad family but do not have identical kernels. Roc
 
 A proof assistant typically separates user-facing elaboration and tactics from a smaller trusted checking mechanism. Automation can propose proof terms without being entrusted to establish their validity independently. The guarantee remains relative to the kernel, axioms, definitions and specification.
 
-Sources: [Rocq core language](https://rocq-prover.org/doc/V9.2.0/refman/language/core/index.html); [Lean elaboration and compilation](https://lean-lang.org/doc/reference/latest/Elaboration-and-Compilation/); [Lean FAQ](https://lean-lang.org/faq/).
+Sources: [Automath archive](https://www.win.tue.nl/automath/); [Coquand and Huet, The Calculus of Constructions (1988)](https://doi.org/10.1016/0890-5401(88)90005-3); [Rocq core language](https://rocq-prover.org/doc/V9.2.0/refman/language/core/index.html); [Lean elaboration and compilation](https://lean-lang.org/doc/reference/latest/Elaboration-and-Compilation/); [Lean FAQ](https://lean-lang.org/faq/).
 
 ## Mathematical and engineering consequences
 
@@ -70,7 +70,7 @@ Software verification exploits related techniques, but the property being establ
 
 These projects do not eliminate the need to validate specifications, assumptions and integration boundaries. A proof that an implementation satisfies an inadequate specification may be mathematically sound and practically insufficient.
 
-Sources: [CompCert manual: formal verification](https://compcert.org/man/manual001.html); [seL4 proofs](https://sel4.org/Verification/proofs.html); [seL4 assumptions](https://www.sel4.org/Verification/assumptions.html); [EverCrypt publication](https://www.microsoft.com/en-us/research/publication/evercrypt-a-fast-verified-cross-platform-cryptographic-provider/).
+Sources: [Gonthier et al., A Machine-Checked Proof of the Odd Order Theorem (2013)](https://doi.org/10.1007/978-3-642-39634-2_14); [CompCert manual: formal verification](https://compcert.org/man/manual001.html); [seL4 proofs](https://sel4.org/Verification/proofs.html); [seL4 assumptions](https://www.sel4.org/Verification/assumptions.html); [EverCrypt publication](https://www.microsoft.com/en-us/research/publication/evercrypt-a-fast-verified-cross-platform-cryptographic-provider/).
 
 ## Homotopy type theory and categorical semantics
 
