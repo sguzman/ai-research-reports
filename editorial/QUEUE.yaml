@@ -11,7 +11,6 @@ rules:
   publication_gate: 'ready/published + draft false + approved profile + article changelog + reviewed/not-applicable duplicate review; Marginalia derives only passing packages at build time'
 
 next_batch:
-  - complex-plane-culture
   - report-elite-discourse-and-structural-critique
   - united-states-of-empire
   - selective-freudian-explanations-in-political-and-media-discourse
@@ -646,17 +645,16 @@ articles:
     maintenance: 'Consult article changelog for editorial history; no active work.'
 
   complex-plane-culture:
-    lifecycle: ready
-    work_state: in-progress
-    priority: P2
+    lifecycle: published
+    work_state: done-for-now
+    priority: P3
     profile: academic
     voice: neutral
     completed_work:
       - academic revision, scientific update, bibliography and independent duplicate review complete
-      - non-deploying Hugo preview passed automated HTML assertions (run 47694352608)
-    blockers:
-      - production deployment verification remains
-    next_action: 'Update Marginalia pinned source, verify production HTML and advance ready to published.'
+      - production deployment verified against pinned source revision and generated HTML
+    blockers: []
+    maintenance: 'Consult article changelog for editorial history; no active work.'
 
   report-elite-discourse-and-structural-critique:
     lifecycle: complete
