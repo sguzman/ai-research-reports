@@ -132,6 +132,16 @@ slug: complex-plane-culture
 status: review
 editorial_profile: academic
 voice: neutral
+relationships:
+  related:
+  - complex-plane-canvas
+editorial:
+  duplicate_review:
+    status: reviewed
+    relationship: independent
+    disposition: keep-separate
+    canonical_slug: complex-plane-culture
+    rationale: Historical and cultural development of complex numbers differs from the companion methodological survey of complex analysis; shared historical background does not duplicate their central purposes.
 subject:
 - Complex numbers
 - Complex plane
