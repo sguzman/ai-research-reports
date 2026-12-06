@@ -646,13 +646,18 @@ articles:
     maintenance: 'Consult article changelog for editorial history; no active work.'
 
   complex-plane-culture:
-    lifecycle: published
-    work_state: queued
+    lifecycle: review
+    work_state: in-progress
     priority: P2
+    profile: academic
+    voice: neutral
+    completed_work:
+      - detailed narrative and section inspection; ordinary mathematical history rather than deliberately stylized writing
+      - companion complex-plane-canvas outline compared; distinct historical versus methodological purpose
     blockers:
-      - editorial classification and duplicate review unresolved
-      - substantive source and integrity review pending
-    next_action: 'Determine whether narrative is ordinary mathematical history or retired stylized writing after full body review; compare complex-plane-canvas; audit historical chronology and math rendering if active.'
+      - historical and scientific source verification, mathematical corrections, asset provenance and rendering pending
+      - formal duplicate review and publication preview pending
+    next_action: 'Revise historical narrative and verify sources, equations and illustrations; record formal duplicate review before readiness.'
 
   report-elite-discourse-and-structural-critique:
     lifecycle: complete

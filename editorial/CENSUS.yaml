@@ -377,13 +377,13 @@ packages:
     - duplicate_review_unresolved
   complex-plane-culture:
     title: Imagining the Imaginary
-    lifecycle: published
-    draft: false
+    lifecycle: review
+    draft: true
     type: posts
-    editorial_profile: null
-    voice: null
+    editorial_profile: academic
+    voice: neutral
     duplicate_review: null
-    has_changelog: false
+    has_changelog: true
     asset_files: 2
     legacy_media_files: 0
     body_bytes: 54023
@@ -391,8 +391,6 @@ packages:
     local_link_or_image_count: 2
     risk_hints: []
     mechanical_flags:
-    - editorial_profile_unresolved
-    - changelog_missing
     - duplicate_review_unresolved
   conserving-radicalism:
     title: Conservation of Radicalism and Asymmetric Co-optability

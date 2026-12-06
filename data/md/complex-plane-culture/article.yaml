@@ -30,7 +30,7 @@ dataset_id: gva.article.complex-plane-culture.v1
 date: '2026-02-12'
 description: 'A cultural-intellectual history of the complex plane (1748--2025): from Euler’s symbolic
   i to Argand diagrams, modern physics, computation, and the aesthetics of fractals.'
-draft: false
+draft: true
 edition: '1'
 epub-chapter-level: 2
 epub-cover-image: cover.png
@@ -138,7 +138,9 @@ sitemap:
   filename: sitemap.xml
   priority: 0
 slug: complex-plane-culture
-status: published
+status: review
+editorial_profile: academic
+voice: neutral
 subject:
 - Complex numbers
 - Complex plane
