@@ -4,6 +4,12 @@ This is the repository-level operational history of corpus cleanup. It complemen
 
 ## 2026-12-06
 
+### Refill ordinary editorial queue
+
+- Selected five manageable legacy packages after reconciling the prior batch. Opening and section-outline inspection informed the specific review tasks, not final classification or approval.
+- Start with type-theory history, then complex-plane cultural history, elite discourse, federalism/empire, and selective Freudian explanation. Prioritize evidence integrity over cosmetic polish; park genuinely stylized material under the revised policy.
+- No package metadata, body, assets, or publication state changed. Full reading, duplicate adjudication, and source verification remain pending.
+
 ### Reconcile August queue and record December deployment
 
 - Marginalia PR #5 repaired the Hugo/Dart Sass build; production run 47594390296 succeeded and deployed gh-pages commit 1871223376ee30e356108e213f63cd7bee5c239e. All three retired stylized research directories are absent and 25 research article directories remain.
