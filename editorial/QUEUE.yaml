@@ -674,12 +674,13 @@ articles:
     profile: academic
     voice: neutral
     completed_work:
-      - initial body and metadata audit; two original PNG assets located
-      - normalized slug and placed article under review
+      - initial intake and legacy image-path repair merged
+      - substantive academic rewrite and primary-source additions
+      - excluded unverified illustrations from body while preserving original files
     blockers:
-      - substantive constitutional and comparative source review pending
-      - image provenance and duplicate review pending
-    next_action: 'Verify constitutional and historical sources; distinguish analogy from evidence and revise comparative claims and civil-rights framing.'
+      - remaining legal and historical reference verification and duplicate review pending
+      - publication preview pending
+    next_action: 'Verify remaining references and comparative provisions; assess related regional and imperial reports.'
 
   selective-freudian-explanations-in-political-and-media-discourse:
     lifecycle: complete
