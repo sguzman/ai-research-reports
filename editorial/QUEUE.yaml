@@ -644,8 +644,8 @@ articles:
       - substantive academic revision and metadata repair merged
       - additional historical references and independent duplicate disposition recorded
     blockers:
-      - external link and preview rendering verification remain
-    next_action: 'Verify external references and inspect a non-public preview before advancing to ready.'
+      - non-public preview rendering verification remains
+    next_action: 'Inspect a non-public preview before advancing to ready; five bibliographic destinations repaired.'
 
   complex-plane-culture:
     lifecycle: published
