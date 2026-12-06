@@ -32,7 +32,7 @@ Reynolds's relational parametricity explains uniformity across type instantiatio
 
 The distinction between checking and inference remains fundamental. A system may have decidable checking of suitably annotated terms even when fully automatic inference is unavailable.
 
-Sources: [Milner, A Theory of Type Polymorphism in Programming (1978)](https://doi.org/10.1016/0022-0000(78)90014-4); [Wadler, Parametricity publications](https://homepages.inf.ed.ac.uk/wadler/topics/parametricity.html).
+Sources: [Milner, A Theory of Type Polymorphism in Programming (1978)](https://www.research.ed.ac.uk/en/publications/a-theory-of-type-polymorphism-in-programming/); [Wadler, Parametricity publications](https://homepages.inf.ed.ac.uk/wadler/topics/parametricity.html).
 
 ## Dependent types and universes
 
@@ -56,7 +56,7 @@ Lean and Rocq belong to this broad family but do not have identical kernels. Roc
 
 A proof assistant typically separates user-facing elaboration and tactics from a smaller trusted checking mechanism. Automation can propose proof terms without being entrusted to establish their validity independently. The guarantee remains relative to the kernel, axioms, definitions and specification.
 
-Sources: [Automath archive](https://www.win.tue.nl/automath/); [Coquand and Huet, The Calculus of Constructions (1988)](https://doi.org/10.1016/0890-5401(88)90005-3); [Rocq core language](https://rocq-prover.org/doc/V9.2.0/refman/language/core/index.html); [Lean elaboration and compilation](https://lean-lang.org/doc/reference/latest/Elaboration-and-Compilation/); [Lean FAQ](https://lean-lang.org/faq/).
+Sources: [De Bruijn, The AUTOMATH Mathematics Checking Project (1974)](https://research.tue.nl/en/publications/the-automath-mathematics-checking-project/); [Coquand and Huet, The Calculus of Constructions (1988)](https://doi.org/10.1016/0890-5401%2888%2990005-3); [Rocq core language](https://rocq-prover.org/doc/V9.2.0/refman/language/core/index.html); [Lean elaboration and compilation](https://lean-lang.org/doc/reference/latest/Elaboration-and-Compilation/); [Lean FAQ](https://lean-lang.org/faq/).
 
 ## Mathematical and engineering consequences
 
@@ -70,7 +70,7 @@ Software verification exploits related techniques, but the property being establ
 
 These projects do not eliminate the need to validate specifications, assumptions and integration boundaries. A proof that an implementation satisfies an inadequate specification may be mathematically sound and practically insufficient.
 
-Sources: [Gonthier et al., A Machine-Checked Proof of the Odd Order Theorem (2013)](https://doi.org/10.1007/978-3-642-39634-2_14); [CompCert manual: formal verification](https://compcert.org/man/manual001.html); [seL4 proofs](https://sel4.org/Verification/proofs.html); [seL4 assumptions](https://www.sel4.org/Verification/assumptions.html); [EverCrypt publication](https://www.microsoft.com/en-us/research/publication/evercrypt-a-fast-verified-cross-platform-cryptographic-provider/).
+Sources: [Gonthier et al., A Machine-Checked Proof of the Odd Order Theorem (2013)](https://www.microsoft.com/en-us/research/publication/a-machine-checked-proof-of-the-odd-order-theorem/); [CompCert manual: formal verification](https://compcert.org/man/manual001.html); [seL4 proofs](https://sel4.org/Verification/proofs.html); [seL4 assumptions](https://www.sel4.org/Verification/assumptions.html); [EverCrypt publication](https://www.microsoft.com/en-us/research/publication/evercrypt-a-fast-veri%EF%AC%81ed-cross-platform-cryptographic-provider/).
 
 ## Homotopy type theory and categorical semantics
 

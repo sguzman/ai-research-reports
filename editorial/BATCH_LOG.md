@@ -4,6 +4,10 @@ This is the repository-level operational history of corpus cleanup. It complemen
 
 ## 2026-12-06
 
+### Type theory history: bibliographic destination repair
+
+- Repaired five reference destinations using identified institutional and publisher records. Preserved cited works and article claims; preview validation remains pending.
+
 ### Type theory history: references and relationship assessment
 
 - Added direct historical references, corrected the self-application wording, and aligned abstract and summary metadata with the revised body.
