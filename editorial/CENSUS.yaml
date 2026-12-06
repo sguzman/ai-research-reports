@@ -1830,13 +1830,13 @@ packages:
     - duplicate_review_unresolved
   selective-freudian-explanations-in-political-and-media-discourse:
     title: Selective Freudian Explanations in Political and Media Discourse
-    lifecycle: complete
-    draft: false
+    lifecycle: review
+    draft: true
     type: report
-    editorial_profile: null
-    voice: null
+    editorial_profile: academic
+    voice: neutral
     duplicate_review: null
-    has_changelog: false
+    has_changelog: true
     asset_files: 0
     legacy_media_files: 0
     body_bytes: 37686
@@ -1844,9 +1844,6 @@ packages:
     local_link_or_image_count: 0
     risk_hints: []
     mechanical_flags:
-    - legacy_or_unknown_lifecycle
-    - editorial_profile_unresolved
-    - changelog_missing
     - duplicate_review_unresolved
     - raw_diagram_source
   structure-and-layout-of-the-cryptocurrency-ecosystem:

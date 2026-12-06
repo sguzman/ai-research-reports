@@ -4,6 +4,10 @@ This is the repository-level operational history of corpus cleanup. It complemen
 
 ## 2026-12-06
 
+### Selective Freudian explanations: editorial intake
+
+- Opened academic/neutral review; identified quotation, empirical inference, diagnosis and raw diagram issues. Original body retained. Source audit and substantive revision pending.
+
 ### United States of Empire: production publication verified
 
 - Direct deployment run 47706547738 passed; deployed canonical revision matches 8fd16efadd96499bfbe6f78916381ebb26f8e38e. HTML title, two tables and analogy qualification verified; legacy image references absent and all three preceding articles retained. Mark published and remove from active batch. Independent visual inspection and exhaustive reference accessibility remain unverified. Next candidate: selective-freudian-explanations-in-political-and-media-discourse.
