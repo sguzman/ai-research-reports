@@ -32,7 +32,7 @@ date: '2026-03-04'
 description: The United States formally operates as a constitutional federation, but many scholars and
   critics argue it often behaves like an empire – a powerful center imposing a uniform vision over diverse
   regions. This report investigates whether th…
-draft: false
+draft: true
 edition: '1'
 epub-chapter-level: 0
 epub-cover-image: ''
@@ -128,8 +128,10 @@ sitemap:
   changefreq: ''
   filename: sitemap.xml
   priority: 0
-slug: the-united-states-of-empire
-status: complete
+slug: united-states-of-empire
+status: review
+editorial_profile: academic
+voice: neutral
 subject:
 - Politics
 - History

@@ -4,6 +4,10 @@ This is the repository-level operational history of corpus cleanup. It complemen
 
 ## 2026-12-06
 
+### United States of Empire: editorial intake
+
+- Initial audit and complete package inventory: two original PNGs retained; absolute image paths and provenance require review. Corrected legacy metadata slug and moved to review/draft. Substantive rewrite and source verification pending.
+
 ### Elite discourse: production publication verified
 
 - Direct deployment run 47700988741 passed; deployed canonical revision matches 08dd336892e4d05e00167c58dcf952e099eaefbd. HTML title, classification table, proposed methodology and evidentiary limitation verified; both preceding articles retained. Mark published and remove from active batch. Independent visual inspection not performed. Next candidate: united-states-of-empire.

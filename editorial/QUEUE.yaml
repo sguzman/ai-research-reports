@@ -668,13 +668,18 @@ articles:
     maintenance: 'Consult changelog; no active work. Proposed research remains unperformed.'
 
   united-states-of-empire:
-    lifecycle: complete
-    work_state: queued
+    lifecycle: review
+    work_state: in-progress
     priority: P2
+    profile: academic
+    voice: neutral
+    completed_work:
+      - initial body and metadata audit; two original PNG assets located
+      - normalized slug and placed article under review
     blockers:
-      - editorial classification and duplicate review unresolved
-      - substantive source and integrity review pending
-    next_action: 'Separate empire analogy from federalism evidence; review comparative constitutional claims, civil-rights context, source quality and local assets; check related regional-folkways reports.'
+      - substantive constitutional and comparative source review pending
+      - image provenance and duplicate review pending
+    next_action: 'Verify constitutional and historical sources; distinguish analogy from evidence and revise comparative claims and civil-rights framing.'
 
   selective-freudian-explanations-in-political-and-media-discourse:
     lifecycle: complete
