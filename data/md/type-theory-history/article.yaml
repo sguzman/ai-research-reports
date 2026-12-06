@@ -24,7 +24,7 @@ creator:
 dataset_id: ''
 date: '2026-02-12'
 description: A historical survey of type theory from Russell and Church to dependent types, proof assistants, formal verification, and homotopy type theory. Distinguishes the logical and computational guarantees of particular systems and their assumptions.
-draft: true
+draft: false
 edition: '1.0'
 epub-chapter-level: 2
 epub-cover-image: ''
@@ -128,7 +128,7 @@ sitemap:
   filename: sitemap.xml
   priority: 0
 slug: type-theory-history
-status: review
+status: ready
 subject:
 - Type theory
 - Mathematical logic

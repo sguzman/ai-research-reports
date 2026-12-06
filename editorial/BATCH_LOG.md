@@ -4,6 +4,11 @@ This is the repository-level operational history of corpus cleanup. It complemen
 
 ## 2026-12-06
 
+### Type theory history: publication readiness
+
+- Marginalia preview run 47676114993 passed actual projection and Hugo compilation, producing 28,727-byte HTML with expected headings, a table and repaired reference destinations. This was automated HTML verification, not visual browser inspection. Temporary preview PR #6 closed without merge.
+- Advance canonical type theory article to ready with draft false. Production deployment and final published transition remain pending.
+
 ### Type theory history: bibliographic destination repair
 
 - Repaired five reference destinations using identified institutional and publisher records. Preserved cited works and article claims; preview validation remains pending.
