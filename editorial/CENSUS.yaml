@@ -2080,12 +2080,12 @@ packages:
     - duplicate_review_unresolved
     - raw_diagram_source
   type-theory-history:
-    title: ''
-    lifecycle: unknown
-    draft: null
-    type: null
-    editorial_profile: null
-    voice: null
+    title: 'From Paradox to Proof: The History of Type Theory'
+    lifecycle: review
+    draft: true
+    type: report
+    editorial_profile: academic
+    voice: neutral
     duplicate_review: null
     has_changelog: true
     asset_files: 0
@@ -2095,8 +2095,6 @@ packages:
     local_link_or_image_count: 0
     risk_hints: []
     mechanical_flags:
-    - legacy_or_unknown_lifecycle
-    - editorial_profile_unresolved
     - duplicate_review_unresolved
   united-states-of-empire:
     title: The United States of Empire
