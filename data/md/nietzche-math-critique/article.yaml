@@ -25,7 +25,7 @@ creator:
 dataset_id: ''
 date: '2026-04-20'
 description: A stylized philosophical critique of prestige, difficulty, and status culture in modern mathematics.
-draft: false
+draft: true
 edition: '1'
 editorial_profile: stylized
 epub-chapter-level: 0
@@ -139,7 +139,7 @@ sitemap:
   filename: sitemap.xml
   priority: 0
 slug: nietzche-math-critique
-status: published
+status: archived
 subject:
 - Philosophy
 - Theory

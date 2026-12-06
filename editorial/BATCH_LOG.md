@@ -2,6 +2,15 @@
 
 This is the repository-level operational history of corpus cleanup. It complements—never replaces—the richer `data/md/<slug>/CHANGELOG.md` inside each changed article package.
 
+## 2026-12-05
+
+### Retire stylized editorial profile from publication
+
+- Owner direction: preserve stylized packages but withdraw them from Marginalia and ordinary editorial work.
+- Archive `a-literary-non-technical-history-of-the-hilbert-p-lya-conjecture`, `culture-gothic`, and `nietzche-math-critique` with `draft: true`; preserve article bodies, assets, profile, voice, and revision history unchanged.
+- Record the retirement in the editorial standard, workflow, queue, and article-local changelogs. The existing publication gate excludes archived packages on the next successful deployment.
+- This is a targeted policy change, not reconciliation of the remaining stale operational queue or a fresh source review.
+
 ## 2026-08-22
 
 ### PR #50 — Refill ordinary editorial queue from corpus census

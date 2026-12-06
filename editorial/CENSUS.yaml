@@ -99,8 +99,8 @@ packages:
     - raw_diagram_source
   a-literary-non-technical-history-of-the-hilbert-p-lya-conjecture:
     title: The Unheard Instrument
-    lifecycle: published
-    draft: false
+    lifecycle: archived
+    draft: true
     type: essay
     editorial_profile: stylized
     voice: literary-analytic
@@ -474,8 +474,8 @@ packages:
     - duplicate_review_unresolved
   culture-gothic:
     title: Aesthetics for the Maimed
-    lifecycle: published
-    draft: false
+    lifecycle: archived
+    draft: true
     type: essay
     editorial_profile: stylized
     voice: polemical
@@ -1595,8 +1595,8 @@ packages:
     - duplicate_review_unresolved
   nietzche-math-critique:
     title: Dead Symbols and their Worship
-    lifecycle: published
-    draft: false
+    lifecycle: archived
+    draft: true
     type: essay
     editorial_profile: stylized
     voice: nietzschean
