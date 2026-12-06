@@ -1,5 +1,5 @@
 ---
-abstract: Report_ Elite Discourse and Structural Critique
+abstract: A proposed research framework for testing whether structural critique in selected U.S. institutional discourse is directed asymmetrically toward external rather than internal targets. No completed empirical corpus or measured results are claimed.
 aliases: []
 author:
 - Salvador Guzman
@@ -22,8 +22,8 @@ creator:
 - Salvador Guzman
 dataset_id: ''
 date: '2026-02-27'
-description: Report_ Elite Discourse and Structural Critique
-draft: false
+description: A hypothesis and proposed research design for studying the direction of institutional structural critique.
+draft: true
 edition: '1'
 epub-chapter-level: 0
 epub-cover-image: ''
@@ -44,7 +44,7 @@ keywords:
 - Political science (General)
 lang: en
 language: English
-lastmod: '2026-02-27'
+lastmod: '2026-12-06'
 layout: ''
 library_of_congress_classification:
   class: JA
@@ -108,7 +108,7 @@ report_no: 53
 report_number: 53
 report_year: 2026
 resources: []
-revision: 1.0.0
+revision: '2.0.0'
 rights: CC0-1.0
 series: Marginalia Reports
 series-number: 53
@@ -120,7 +120,9 @@ sitemap:
   filename: sitemap.xml
   priority: 0
 slug: elite-discourse-and-structural-critique
-status: complete
+status: review
+editorial_profile: academic
+voice: neutral
 subject:
 - Politics
 - History
@@ -128,7 +130,7 @@ subjects:
 - Politics
 - History
 subtitle: ''
-summary: Report_ Elite Discourse and Structural Critique
+summary: A testable hypothesis about institutional self-critique, with illustrative source material and a proposed comparative coding design.
 tags:
 - elite-discourse-and-structural-critique
 - politics

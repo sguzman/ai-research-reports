@@ -4,6 +4,10 @@ This is the repository-level operational history of corpus cleanup. It complemen
 
 ## 2026-12-06
 
+### Elite discourse: research integrity revision
+
+- Canonical recursive tree inventory found no accompanying corpus or coding records in the article package. Original DOCX retained. Replaced unsupported empirical claims with a hypothesis and proposed comparative research design, preserving the question and source leads without claiming measurements. Source verification and duplicate review pending.
+
 ### Complex plane cultural history: production publication verified
 
 - Direct Marginalia deployment run 47694678353 passed; deployed revision matches 14d6e37444ab7e48c4e9a414341bd96421d72446. HTML title, table and 2026 quantum reference verified; previous type theory article retained. Mark published and remove from active batch. Browser appearance and exhaustive link accessibility not independently verified. Next candidate: report-elite-discourse-and-structural-critique.

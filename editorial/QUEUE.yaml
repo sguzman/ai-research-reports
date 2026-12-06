@@ -657,13 +657,19 @@ articles:
     maintenance: 'Consult article changelog for editorial history; no active work.'
 
   report-elite-discourse-and-structural-critique:
-    lifecycle: complete
-    work_state: queued
+    lifecycle: review
+    work_state: in-progress
     priority: P2
+    profile: academic
+    voice: neutral
+    completed_work:
+      - recursive canonical tree inventory and research-integrity audit
+      - converted unsupported empirical claims to explicitly proposed research design
+      - removed raw diagram and hypothetical results; retained hypothesis and source leads
     blockers:
-      - editorial classification and duplicate review unresolved
-      - substantive source and integrity review pending
-    next_action: 'Require underlying corpus, sampling and coding evidence before retaining quantitative claims; otherwise label hypothesis and illustrative evidence; audit duplicate candidates and diagram/assets.'
+      - source verification and formal duplicate review pending
+      - publication preview pending
+    next_action: 'Verify candidate sources, compare related articles and record independent duplicate disposition.'
 
   united-states-of-empire:
     lifecycle: complete
