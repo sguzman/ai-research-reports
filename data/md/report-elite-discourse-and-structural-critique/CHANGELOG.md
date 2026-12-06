@@ -2,6 +2,7 @@
 
 | Date | Change |
 | --- | --- |
+| 2026-12-06 | Verified direct deployment run 47700988741 and exact deployed source revision 08dd336892e4d05e00167c58dcf952e099eaefbd. Production HTML contains title, classification table, proposed research design and explicit uncompleted-study limitation. Both previous articles retained. Advance ready to published; no body changes. Independent browser appearance not verified. |
 | 2026-12-06 | Non-deploying Marginalia preview run 47699788958 passed actual projection and Hugo build, producing 21,209-byte HTML with expected evidentiary limits, methodology, classification table and reference destinations. Previous two articles retained. Preview PR #9 closed without merge. Census absolute_path_in_body is a false positive from legitimate HTTPS /home/ paths, not local file references. Advance to ready; production verification pending. Independent visual inspection not performed. |
 | 2026-12-06 | Recorded prior six-destination accessibility audit (not independent replication or validation of claims). Compared companion report openings and section structures for Freudian attribution, rebel-PMC, asymmetric co-optability, elite xenophilia and managerial compensation; retained independent disposition and three closest related reports. Added explicit distinction between adjacent research questions. Preview remains pending. |
 | 2026-12-06 | Corrected legacy metadata slug to match canonical package directory, resolving editorial lint failure. Existing identifier and original source preserved. |

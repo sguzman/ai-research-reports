@@ -4,6 +4,10 @@ This is the repository-level operational history of corpus cleanup. It complemen
 
 ## 2026-12-06
 
+### Elite discourse: production publication verified
+
+- Direct deployment run 47700988741 passed; deployed canonical revision matches 08dd336892e4d05e00167c58dcf952e099eaefbd. HTML title, classification table, proposed methodology and evidentiary limitation verified; both preceding articles retained. Mark published and remove from active batch. Independent visual inspection not performed. Next candidate: united-states-of-empire.
+
 ### Elite discourse: publication readiness
 
 - Non-deploying preview run 47699788958 passed, producing 21,209-byte HTML with research limitations, classification table and reference destinations; both earlier publications retained. Preview PR #9 closed without merge. Census path warning is a false positive from legitimate HTTPS references. Advance to ready; production verification and independent visual inspection remain pending.
