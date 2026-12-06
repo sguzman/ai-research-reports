@@ -4,6 +4,10 @@ This is the repository-level operational history of corpus cleanup. It complemen
 
 ## 2026-12-06
 
+### Selective Freudian explanations: publication readiness
+
+- Non-deploying preview run 47710586775 passed, generating 21,733-byte HTML with two tables, expected sections, research limitations and reference destinations. Raw flowchart absent, four earlier publications retained. Preview PR #11 closed without merge. Advance to ready; production verification pending. Independent visual inspection and exhaustive source verification remain unperformed.
+
 ### Selective Freudian explanations: source and duplicate assessment
 
 - Reopened three commentary destinations, ACL and Cambridge publication records; added Cambridge issue details and DOI. Compared four adjacent report scopes; keep separate with three related reports. No new empirical findings claimed. Full-text duplicate comparison and exhaustive source-content verification not established. Preview pending.

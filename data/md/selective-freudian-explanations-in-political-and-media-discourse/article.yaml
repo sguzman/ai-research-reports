@@ -23,7 +23,7 @@ creator:
 dataset_id: ''
 date: '2026-03-21'
 description: A proposed comparative framework for testing selective psychoanalytic attribution in political discourse, distinguishing illustrative commentary from empirical evidence.
-draft: true
+draft: false
 edition: '1'
 epub-chapter-level: 0
 epub-cover-image: ''
@@ -120,7 +120,7 @@ sitemap:
   filename: sitemap.xml
   priority: 0
 slug: selective-freudian-explanations-in-political-and-media-discourse
-status: review
+status: ready
 editorial_profile: academic
 voice: neutral
 relationships:
