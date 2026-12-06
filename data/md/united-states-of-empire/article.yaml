@@ -23,7 +23,7 @@ creator:
 dataset_id: ''
 date: '2026-03-04'
 description: 'An analytical examination of national authority, regional autonomy and pluralism in American federalism, distinguishing the imperial analogy from constitutional evidence.'
-draft: true
+draft: false
 edition: '1'
 epub-chapter-level: 0
 epub-cover-image: ''
@@ -120,7 +120,7 @@ sitemap:
   filename: sitemap.xml
   priority: 0
 slug: united-states-of-empire
-status: review
+status: ready
 editorial_profile: academic
 voice: neutral
 relationships:
