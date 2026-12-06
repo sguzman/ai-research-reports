@@ -2098,13 +2098,12 @@ packages:
     has_changelog: true
     asset_files: 2
     legacy_media_files: 0
-    body_bytes: 35718
+    body_bytes: 35545
     h1_count: 1
-    local_link_or_image_count: 0
+    local_link_or_image_count: 2
     risk_hints: []
     mechanical_flags:
     - duplicate_review_unresolved
-    - absolute_path_in_body
   when-subverted-masculinity-boomerangs-into-underdog-masculinity:
     title: When “Subverted Masculinity” Boomerangs into “Underdog Masculinity”
     lifecycle: complete
