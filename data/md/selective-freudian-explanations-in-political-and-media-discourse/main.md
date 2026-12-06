@@ -63,6 +63,10 @@ Public discourse can be studied without inferring private mental states. A consi
 
 Psychoanalytic interpretation can generate hypotheses, but the persuasive force of a label does not establish its accuracy. The central research question remains open: whether explanatory vocabulary is distributed asymmetrically after relevant differences between speakers, targets and contexts are taken into account.
 
+## Related research
+
+*Elite Discourse and Structural Critique* proposes a complementary test of institutional self-critique. *Formalizing the Elite Xenophilia Hypothesis* concerns incentives and policy, while *Puritan Moral Psychology and the Genealogy of American Progressivism* examines historical transmission and analogy. Their hypotheses and units of analysis differ from the present study of explanatory vocabulary. None supplies a comparative corpus for the present question.
+
 ## References and candidate sources
 
 - Walter Laqueur, [The Terrorism to Come](https://www.hoover.org/research/terrorism-come), Hoover Institution, 2004.
@@ -70,4 +74,4 @@ Psychoanalytic interpretation can generate hypotheses, but the persuasive force 
 - [If we know our history well, the right wing populist wave sweeping Europe will ebb away](https://www.euronews.com/2019/08/19/the-populist-wave-will-it-ebb-or-flow), Euronews opinion, 19 August 2019.
 - Ziva Kunda, *The Case for Motivated Reasoning*, Psychological Bulletin 108(3), 480–498 (1990), DOI: 10.1037/0033-2909.108.3.480.
 - Dorottya Demszky et al., [Analyzing Polarization in Social Media: Method and Application to Tweets on 21 Mass Shootings](https://aclanthology.org/N19-1304/), NAACL-HLT (2019).
-- [An Outbreak of Selective Attribution: Partisanship and Blame in the COVID-19 Pandemic](https://www.cambridge.org/core/journals/american-political-science-review/article/an-outbreak-of-selective-attribution-partisanship-and-blame-in-the-covid19-pandemic/C869E5F854BE66E1822F6E34E3116E94), American Political Science Review.
+- [An Outbreak of Selective Attribution: Partisanship and Blame in the COVID-19 Pandemic](https://www.cambridge.org/core/journals/american-political-science-review/article/an-outbreak-of-selective-attribution-partisanship-and-blame-in-the-covid19-pandemic/C869E5F854BE66E1822F6E34E3116E94), American Political Science Review 118(1), 423–441 (2024), DOI: 10.1017/S0003055423000047.

@@ -1835,16 +1835,15 @@ packages:
     type: report
     editorial_profile: academic
     voice: neutral
-    duplicate_review: null
+    duplicate_review: reviewed
     has_changelog: true
     asset_files: 0
     legacy_media_files: 0
-    body_bytes: 8062
+    body_bytes: 8603
     h1_count: 1
     local_link_or_image_count: 0
     risk_hints: []
-    mechanical_flags:
-    - duplicate_review_unresolved
+    mechanical_flags: []
   structure-and-layout-of-the-cryptocurrency-ecosystem:
     title: Structure and Layout of the Cryptocurrency Ecosystem
     lifecycle: draft

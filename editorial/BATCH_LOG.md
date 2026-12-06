@@ -4,6 +4,10 @@ This is the repository-level operational history of corpus cleanup. It complemen
 
 ## 2026-12-06
 
+### Selective Freudian explanations: source and duplicate assessment
+
+- Reopened three commentary destinations, ACL and Cambridge publication records; added Cambridge issue details and DOI. Compared four adjacent report scopes; keep separate with three related reports. No new empirical findings claimed. Full-text duplicate comparison and exhaustive source-content verification not established. Preview pending.
+
 ### Selective Freudian explanations: substantive revision
 
 - Reframed as an untested discourse hypothesis; removed unverifiable quotations, unsupported causal generalizations and raw diagrams. Retained accessible commentary and adjacent academic research, with explicit limits. Original preserved in history. Source-specific checks and duplicate assessment pending.
