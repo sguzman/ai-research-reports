@@ -4,6 +4,10 @@ This is the repository-level operational history of corpus cleanup. It complemen
 
 ## 2026-12-06
 
+### Elite discourse: publication readiness
+
+- Non-deploying preview run 47699788958 passed, producing 21,209-byte HTML with research limitations, classification table and reference destinations; both earlier publications retained. Preview PR #9 closed without merge. Census path warning is a false positive from legitimate HTTPS references. Advance to ready; production verification and independent visual inspection remain pending.
+
 ### Elite discourse: source and duplicate assessment
 
 - Recorded prior reference-accessibility audit, without treating candidate material as systematic evidence. Compared five adjacent report scopes; retained independent disposition and three related relationships. Non-deploying preview pending.

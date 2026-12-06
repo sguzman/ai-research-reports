@@ -657,18 +657,19 @@ articles:
     maintenance: 'Consult article changelog for editorial history; no active work.'
 
   report-elite-discourse-and-structural-critique:
-    lifecycle: review
+    lifecycle: ready
     work_state: in-progress
     priority: P2
     profile: academic
     voice: neutral
     completed_work:
       - research-integrity revision and slug repair merged
-      - prior six-source accessibility audit recorded with evidentiary limitations
-      - five adjacent report scopes compared and independent duplicate disposition recorded
+      - source audit and independent duplicate disposition recorded
+      - non-deploying Hugo preview passed HTML assertions (run 47699788958)
+      - census path warning inspected and identified as legitimate HTTPS references
     blockers:
-      - non-deploying publication preview pending
-    next_action: 'Validate actual publication projection and HTML before advancing to ready.'
+      - production deployment verification remains
+    next_action: 'Update Marginalia pinned source, verify production HTML and advance ready to published.'
 
   united-states-of-empire:
     lifecycle: complete
