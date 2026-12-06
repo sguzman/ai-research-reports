@@ -377,7 +377,7 @@ packages:
     - duplicate_review_unresolved
   complex-plane-culture:
     title: Imagining the Imaginary
-    lifecycle: ready
+    lifecycle: published
     draft: false
     type: posts
     editorial_profile: academic
