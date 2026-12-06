@@ -42,7 +42,7 @@ Commentary about university leadership during campus protests raises questions a
 
 Philanthropic discussion of economic reform, including examples involving wealthy donors questioning the systems from which they benefited, supplies potential counterexamples to a simple self-exemption hypothesis. Internal equity initiatives likewise warrant examination. These examples should not be classified as rare or typical without a denominator and consistent sampling.
 
-The sources below are leads inherited from the earlier article, not an independently validated corpus. Their accessibility and exact claims require verification before empirical use.
+The sources below are leads inherited from the earlier article, not an independently validated corpus. The six source destinations were reported accessible during editorial review; they remain leads, not a systematic sample or evidence of measured asymmetry. Specific claims require verification before empirical use.
 
 ## Proposed research design
 
@@ -62,6 +62,10 @@ No such study is represented as completed here. No sample counts, statistical te
 A robust finding of directional asymmetry could motivate research into institutional incentives, reputational pressures and the relationship between public moral language and accountability. Conversely, substantial internal critique, similar asymmetries across political orientations, or disappearance of the effect after genre matching would weaken the original hypothesis.
 
 Public discourse alone cannot establish private intentions or the full extent of institutional self-assessment. The proposed inquiry therefore concerns observable statements and their targets, with causal interpretation reserved for further evidence.
+
+## Related research
+
+Several companion reports address adjacent questions: selective psychological attribution in political discourse, symbolic rebellion versus material opposition in professional-managerial institutions, and the institutional incorporation of radical movements. These mechanisms may inform competing hypotheses, but they are distinct from measuring the direction of structural critique relative to a speaker's own institution. Their findings are not treated as observations in the proposed study.
 
 ## References and candidate source material
 

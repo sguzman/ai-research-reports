@@ -663,13 +663,12 @@ articles:
     profile: academic
     voice: neutral
     completed_work:
-      - recursive canonical tree inventory and research-integrity audit
-      - converted unsupported empirical claims to explicitly proposed research design
-      - removed raw diagram and hypothetical results; retained hypothesis and source leads
+      - research-integrity revision and slug repair merged
+      - prior six-source accessibility audit recorded with evidentiary limitations
+      - five adjacent report scopes compared and independent duplicate disposition recorded
     blockers:
-      - source verification and formal duplicate review pending
-      - publication preview pending
-    next_action: 'Verify candidate sources, compare related articles and record independent duplicate disposition.'
+      - non-deploying publication preview pending
+    next_action: 'Validate actual publication projection and HTML before advancing to ready.'
 
   united-states-of-empire:
     lifecycle: complete
