@@ -641,11 +641,11 @@ articles:
     profile: academic
     voice: neutral
     completed_work:
-      - rewrote body around distinct historical and technical developments; corrected inference, consistency, verification and equality claims
-      - repaired missing cover metadata and draft/status contradiction
+      - substantive academic revision and metadata repair merged
+      - additional historical references and independent duplicate disposition recorded
     blockers:
-      - final source audit, duplicate relationship adjudication and rendering review remain
-    next_action: 'Verify remaining historical references, complete relationship review, inspect rendering, and assess publication readiness.'
+      - external link and preview rendering verification remain
+    next_action: 'Verify external references and inspect a non-public preview before advancing to ready.'
 
   complex-plane-culture:
     lifecycle: published
