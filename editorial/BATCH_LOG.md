@@ -4,6 +4,10 @@ This is the repository-level operational history of corpus cleanup. It complemen
 
 ## 2026-12-06
 
+### Complex plane cultural history: production publication verified
+
+- Direct Marginalia deployment run 47694678353 passed; deployed revision matches 14d6e37444ab7e48c4e9a414341bd96421d72446. HTML title, table and 2026 quantum reference verified; previous type theory article retained. Mark published and remove from active batch. Browser appearance and exhaustive link accessibility not independently verified. Next candidate: report-elite-discourse-and-structural-critique.
+
 ### Complex plane cultural history: publication readiness
 
 - Preview run 47694352608 passed actual projection and Hugo build, producing 25,158-byte HTML with expected headings, table and reference destinations. Preview PR #8 closed without merge. Advance to ready; direct deployment pending. Visual inspection and exhaustive external accessibility not verified.
