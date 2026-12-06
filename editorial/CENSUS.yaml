@@ -1759,8 +1759,8 @@ packages:
     - raw_diagram_source
   report-elite-discourse-and-structural-critique:
     title: Elite Discourse and Structural Critique
-    lifecycle: review
-    draft: true
+    lifecycle: ready
+    draft: false
     type: report
     editorial_profile: academic
     voice: neutral

@@ -23,7 +23,7 @@ creator:
 dataset_id: ''
 date: '2026-02-27'
 description: A hypothesis and proposed research design for studying the direction of institutional structural critique.
-draft: true
+draft: false
 edition: '1'
 epub-chapter-level: 0
 epub-cover-image: ''
@@ -120,7 +120,7 @@ sitemap:
   filename: sitemap.xml
   priority: 0
 slug: report-elite-discourse-and-structural-critique
-status: review
+status: ready
 editorial_profile: academic
 voice: neutral
 relationships:
