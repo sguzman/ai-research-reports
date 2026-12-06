@@ -11,7 +11,6 @@ rules:
   publication_gate: 'ready/published + draft false + approved profile + article changelog + reviewed/not-applicable duplicate review; Marginalia derives only passing packages at build time'
 
 next_batch:
-  - report-elite-discourse-and-structural-critique
   - united-states-of-empire
   - selective-freudian-explanations-in-political-and-media-discourse
 
@@ -657,19 +656,16 @@ articles:
     maintenance: 'Consult article changelog for editorial history; no active work.'
 
   report-elite-discourse-and-structural-critique:
-    lifecycle: ready
-    work_state: in-progress
-    priority: P2
+    lifecycle: published
+    work_state: done-for-now
+    priority: P3
     profile: academic
     voice: neutral
     completed_work:
-      - research-integrity revision and slug repair merged
-      - source audit and independent duplicate disposition recorded
-      - non-deploying Hugo preview passed HTML assertions (run 47699788958)
-      - census path warning inspected and identified as legitimate HTTPS references
-    blockers:
-      - production deployment verification remains
-    next_action: 'Update Marginalia pinned source, verify production HTML and advance ready to published.'
+      - research-integrity revision, source audit and independent duplicate review complete
+      - production deployment verified against pinned revision and generated HTML
+    blockers: []
+    maintenance: 'Consult changelog; no active work. Proposed research remains unperformed.'
 
   united-states-of-empire:
     lifecycle: complete
