@@ -2,6 +2,15 @@
 
 This is the repository-level operational history of corpus cleanup. It complements—never replaces—the richer `data/md/<slug>/CHANGELOG.md` inside each changed article package.
 
+## 2026-12-06
+
+### Reconcile August queue and record December deployment
+
+- Marginalia PR #5 repaired the Hugo/Dart Sass build; production run 47594390296 succeeded and deployed gh-pages commit 1871223376ee30e356108e213f63cd7bee5c239e. All three retired stylized research directories are absent and 25 research article directories remain.
+- Reconciled five stale queued entries against canonical metadata and August package changelogs; all were already published. Cleared the exhausted ordinary next_batch rather than repeat completed reviews.
+- Recorded ready-to-published transitions for the Maxwell history, Liberal Gothic diagnostic taxonomy, and Marx–Engels report after verifying their deployed directories. Added missing queue records for these and the published Chomsky evidence companion and archived duplicate/retired packages.
+- No article bodies, assets, or source judgments changed. Fresh ordinary batch selection remains pending; existing dedicated blocked streams remain unchanged.
+
 ## 2026-12-05
 
 ### Retire stylized editorial profile from publication
