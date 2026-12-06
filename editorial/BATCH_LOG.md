@@ -4,6 +4,10 @@ This is the repository-level operational history of corpus cleanup. It complemen
 
 ## 2026-12-06
 
+### United States of Empire: substantive revision
+
+- Reframed imperial analogy as hypothesis, corrected constitutional and comparative distinctions, removed unsupported rankings, and preserved both unverified illustrations outside the body. Primary-source additions made; remaining legal and historical reference checks and duplicate review pending.
+
 ### United States of Empire: editorial intake
 
 - Initial audit and complete package inventory: two original PNGs retained; absolute image paths and provenance require review. Corrected legacy metadata slug and moved to review/draft. Substantive rewrite and source verification pending.
