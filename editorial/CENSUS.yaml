@@ -1188,7 +1188,7 @@ packages:
     - raw_diagram_source
   liberal-gothic-an-analytical-report:
     title: 'Liberal Gothic: A Diagnostic Taxonomy'
-    lifecycle: ready
+    lifecycle: published
     draft: false
     type: report
     editorial_profile: academic
@@ -1333,7 +1333,7 @@ packages:
     - h1_count_not_one
   marx-engels:
     title: 'Before “Scientific Socialism”: Marx, Engels, and the Communist Manifesto'
-    lifecycle: ready
+    lifecycle: published
     draft: false
     type: research-essay
     editorial_profile: academic
@@ -1485,7 +1485,7 @@ packages:
     - duplicate_review_unresolved
   maxwells-equations-a-human-centered-historical-and-scientific-analysis:
     title: 'The Light in the Field: Maxwell, Faraday, and the Making of Electromagnetism'
-    lifecycle: ready
+    lifecycle: published
     draft: false
     type: report
     editorial_profile: academic
