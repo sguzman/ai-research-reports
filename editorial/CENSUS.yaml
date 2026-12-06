@@ -1839,13 +1839,12 @@ packages:
     has_changelog: true
     asset_files: 0
     legacy_media_files: 0
-    body_bytes: 37686
+    body_bytes: 8062
     h1_count: 1
     local_link_or_image_count: 0
     risk_hints: []
     mechanical_flags:
     - duplicate_review_unresolved
-    - raw_diagram_source
   structure-and-layout-of-the-cryptocurrency-ecosystem:
     title: Structure and Layout of the Cryptocurrency Ecosystem
     lifecycle: draft

@@ -1,5 +1,5 @@
 ---
-abstract: Selective Freudian Explanations in Political and Media Discourse
+abstract: A proposed comparative framework for testing selective psychoanalytic attribution in political discourse, distinguishing illustrative commentary from empirical evidence.
 aliases: []
 author:
 - Salvador Guzman
@@ -22,7 +22,7 @@ creator:
 - Salvador Guzman
 dataset_id: ''
 date: '2026-03-21'
-description: Selective Freudian Explanations in Political and Media Discourse
+description: A proposed comparative framework for testing selective psychoanalytic attribution in political discourse, distinguishing illustrative commentary from empirical evidence.
 draft: true
 edition: '1'
 epub-chapter-level: 0
@@ -44,7 +44,7 @@ keywords:
 - Political science (General)
 lang: en
 language: English
-lastmod: '2026-03-21'
+lastmod: '2026-12-06'
 layout: ''
 library_of_congress_classification:
   class: JA
@@ -108,7 +108,7 @@ report_no: 74
 report_number: 74
 report_year: 2026
 resources: []
-revision: 1.0.0
+revision: '2.0.0'
 rights: CC0-1.0
 series: Marginalia Reports
 series-number: 74
@@ -130,7 +130,7 @@ subjects:
 - Politics
 - History
 subtitle: ''
-summary: Selective Freudian Explanations in Political and Media Discourse
+summary: A proposed comparative framework for testing selective psychoanalytic attribution in political discourse, distinguishing illustrative commentary from empirical evidence.
 tags:
 - selective-freudian-explanations-in-political-and-media-discourse
 - politics
