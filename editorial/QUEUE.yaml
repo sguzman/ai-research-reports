@@ -635,17 +635,17 @@ articles:
     next_action: 'Retain archived source and relationship provenance; no publication.'
 
   type-theory-history:
-    lifecycle: review
+    lifecycle: ready
     work_state: in-progress
     priority: P2
     profile: academic
     voice: neutral
     completed_work:
-      - substantive academic revision and metadata repair merged
-      - additional historical references and independent duplicate disposition recorded
+      - substantive academic revision, source repairs and independent duplicate assessment complete
+      - non-deploying Hugo preview passed automated HTML assertions (run 47676114993)
     blockers:
-      - non-public preview rendering verification remains
-    next_action: 'Inspect a non-public preview before advancing to ready; five bibliographic destinations repaired.'
+      - production deployment verification remains
+    next_action: 'Verify deployed HTML and advance ready to published; then remove from active batch.'
 
   complex-plane-culture:
     lifecycle: published
