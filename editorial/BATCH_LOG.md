@@ -4,6 +4,11 @@ This is the repository-level operational history of corpus cleanup. It complemen
 
 ## 2026-12-06
 
+### Type theory history: substantive review revision
+
+- Reworked the inherited survey into a source-linked academic history, corrected overclaims about consistency, inference, Curry–Howard, univalence and verified systems, and removed duplicate citation exports.
+- Corrected draft metadata and nonexistent cover references; established an article changelog. Kept the package in review pending remaining historical-source, duplicate and rendering checks.
+
 ### Refill ordinary editorial queue
 
 - Selected five manageable legacy packages after reconciling the prior batch. Opening and section-outline inspection informed the specific review tasks, not final classification or approval.

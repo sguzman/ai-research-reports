@@ -21,21 +21,21 @@ categories:
 - computer science
 - logic
 - history of ideas
-cover-image: cover.png
-cover_image: cover.png
+cover-image: ''
+cover_image: ''
 creator:
 - Salvador Guzman
 dataset_id: ''
 date: '2026-02-12'
 description: A comprehensive history of type theory (1900s to the present), tracing its mathematical origins,
   its integration into programming languages, and its modern role in proof assistants and verified software/hardware.
-draft: false
+draft: true
 edition: '1.0'
 epub-chapter-level: 2
-epub-cover-image: cover.png
+epub-cover-image: ''
 epub-stylesheet: epub.css
 epub-title-page: false
-epub_cover_image: cover.png
+epub_cover_image: ''
 expiryDate: ''
 format: text/markdown
 headless: false
@@ -57,14 +57,14 @@ keywords:
 - programming languages
 lang: en
 language: English
-lastmod: '2026-02-12'
+lastmod: '2026-12-06'
 layout: ''
 library_of_congress_classification:
   class: QA76
   description: Computer science, software, web standards, and computing history.
   label: Computer science
 license: CC0-1.0
-linkTitle: A Comprehensive History of Type Theory (1900s--Present)
+linkTitle: From Paradox to Proof: The History of Type Theory
 markup: ''
 number-sections: true
 outputs: []
@@ -91,7 +91,7 @@ report:
   level: ''
   method: ''
   methods: []
-  name: A Comprehensive History of Type Theory (1900s--Present)
+  name: From Paradox to Proof: The History of Type Theory
   notes: ''
   number: '047'
   organization: Marginalia
@@ -110,9 +110,9 @@ report:
   subject: ''
   time_scope: ''
   time_span: ''
-  topic: A Comprehensive History of Type Theory (1900s--Present)
+  topic: From Paradox to Proof: The History of Type Theory
   type: article
-  version: '1'
+  version: '2'
   year: 2026
 report-no: '047'
 report-number: '047'
@@ -121,7 +121,7 @@ report_no: 47
 report_number: 47
 report_year: 2026
 resources: []
-revision: '1'
+revision: '2'
 rights: CC0-1.0
 series: Marginalia Reports
 series-number: 47
@@ -133,7 +133,7 @@ sitemap:
   filename: sitemap.xml
   priority: 0
 slug: type-theory-history
-status: draft
+status: review
 subject:
 - Type theory
 - Mathematical logic
@@ -161,12 +161,14 @@ tags:
 - formal-verification
 - proof-assistants
 - history
-title: A Comprehensive History of Type Theory (1900s--Present)
+title: From Paradox to Proof: The History of Type Theory
 toc: true
 toc-depth: 3
 toc-title: Contents
 translationKey: ''
-type: article
+type: report
+editorial_profile: academic
+voice: neutral
 url: ''
 weight: 0
 ...
