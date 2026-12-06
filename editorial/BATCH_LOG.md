@@ -4,6 +4,10 @@ This is the repository-level operational history of corpus cleanup. It complemen
 
 ## 2026-12-06
 
+### United States of Empire: publication readiness
+
+- Non-deploying preview run 47705927137 passed, producing 27,506-byte HTML with two tables, expected sections and reference destinations; legacy illustrations excluded and three previous publications retained. Preview PR #10 closed without merge. Advance to ready; production verification pending. Independent visual inspection and exhaustive external reference accessibility remain unverified.
+
 ### United States of Empire: source and duplicate assessment
 
 - Added historical and legal reference destinations; compared four adjacent report scopes and retained independent disposition with three related reports. Original unverified illustrations remain outside body. Exhaustive reference accessibility and full-text duplicate comparison not established. Preview pending.
