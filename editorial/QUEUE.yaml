@@ -686,9 +686,9 @@ articles:
     profile: academic
     voice: neutral
     completed_work:
-      - initial article and metadata audit
-      - opened academic review and retained original body
+      - substantive integrity rewrite and operational coding design
+      - accessible commentary and adjacent academic records retained
     blockers:
-      - quotation, source and empirical-inference verification pending
-      - raw diagram repair and duplicate assessment pending
-    next_action: 'Audit primary quotations and empirical studies; revise unsupported generalizations and distinguish evidence from hypotheses.'
+      - remaining source-specific verification and duplicate assessment pending
+      - publication preview pending
+    next_action: 'Verify retained source claims and compare adjacent reports before preview.'

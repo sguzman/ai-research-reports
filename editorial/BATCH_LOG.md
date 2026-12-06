@@ -4,6 +4,10 @@ This is the repository-level operational history of corpus cleanup. It complemen
 
 ## 2026-12-06
 
+### Selective Freudian explanations: substantive revision
+
+- Reframed as an untested discourse hypothesis; removed unverifiable quotations, unsupported causal generalizations and raw diagrams. Retained accessible commentary and adjacent academic research, with explicit limits. Original preserved in history. Source-specific checks and duplicate assessment pending.
+
 ### Selective Freudian explanations: editorial intake
 
 - Opened academic/neutral review; identified quotation, empirical inference, diagnosis and raw diagram issues. Original body retained. Source audit and substantive revision pending.
