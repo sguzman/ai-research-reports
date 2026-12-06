@@ -4,6 +4,10 @@ This is the repository-level operational history of corpus cleanup. It complemen
 
 ## 2026-12-06
 
+### Complex plane cultural history: publication readiness
+
+- Preview run 47694352608 passed actual projection and Hugo build, producing 25,158-byte HTML with expected headings, table and reference destinations. Preview PR #8 closed without merge. Advance to ready; direct deployment pending. Visual inspection and exhaustive external accessibility not verified.
+
 ### Complex plane cultural history: bibliographic and duplicate review
 
 - Checked reference identities against historical, journal and publisher records; corrected bibliographic details and recorded independent keep-separate disposition relative to complex-plane-canvas. Final link checks and non-deploying preview remain pending.

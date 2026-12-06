@@ -23,7 +23,7 @@ creator:
 dataset_id: gva.article.complex-plane-culture.v1
 date: '2026-02-12'
 description: Historical development and applications of complex numbers and the complex plane.
-draft: true
+draft: false
 edition: '1'
 epub-chapter-level: 2
 epub-stylesheet: epub.css
@@ -129,7 +129,7 @@ sitemap:
   filename: sitemap.xml
   priority: 0
 slug: complex-plane-culture
-status: review
+status: ready
 editorial_profile: academic
 voice: neutral
 relationships:
