@@ -2094,16 +2094,15 @@ packages:
     type: report
     editorial_profile: academic
     voice: neutral
-    duplicate_review: null
+    duplicate_review: reviewed
     has_changelog: true
     asset_files: 2
     legacy_media_files: 0
-    body_bytes: 12066
+    body_bytes: 13122
     h1_count: 1
     local_link_or_image_count: 0
     risk_hints: []
-    mechanical_flags:
-    - duplicate_review_unresolved
+    mechanical_flags: []
   when-subverted-masculinity-boomerangs-into-underdog-masculinity:
     title: When “Subverted Masculinity” Boomerangs into “Underdog Masculinity”
     lifecycle: complete

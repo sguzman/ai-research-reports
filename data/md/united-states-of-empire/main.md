@@ -78,17 +78,22 @@ To test the centralization hypothesis, a future comparative study could operatio
 
 The cases discussed here demonstrate tensions within federalism, but do not establish a systematic causal relationship between centralization and cultural homogenization. The imperial analogy is useful insofar as it motivates precise questions about power and consent; it becomes misleading when it substitutes a political label for institutional evidence.
 
+## Related research
+
+Companion reports examine legal professions as institutional operators through a folkways lens, nationalism and territorial identity, and U.S. foreign intervention. These questions overlap with the broader problem of power but do not substitute for analysis of domestic constitutional authority. The present inquiry remains distinct from both the study of legal professionals and the study of overseas imperial policy.
+
 ## References and further reading
 
 - David Hackett Fischer, *Albion's Seed: Four British Folkways in America* (Oxford University Press, 1989).
 - Olivier Beaud, [Federation and empire: About a conceptual distinction of political forms](https://academic.oup.com/icon/article/16/4/1199/5297612), *International Journal of Constitutional Law*, 16(4), 2018.
 - [U.S. Constitution and amendments](https://constitution.congress.gov/), Congress.gov.
-- National Archives, [Brown v. Board of Education (1954)](https://www.archives.gov/milestone-documents/brown-v-board-of-education).
-- *South Dakota v. Dole*, 483 U.S. 203 (1987).
-- *National Federation of Independent Business v. Sebelius*, 567 U.S. 519 (2012).
+- National Archives, [Brown v. Board of Education (1954)](https://www.archives.gov/milestone-documents/brown-v-board-of-education) and [Executive Order 10730 (1957)](https://www.archives.gov/milestone-documents/executive-order-10730).
+- PBS American Experience, [Civil Rights Hot Spots](https://www.pbs.org/wgbh/americanexperience/features/mlk-civil-rights-hot-spots/), including Boston in 1974.
+- *South Dakota v. Dole*, 483 U.S. 203 (1987); see also [Anti-Coercion Requirement and Spending Clause](https://www.law.cornell.edu/constitution-conan/article-1/section-8/clause-1/anti-coercion-requirement-and-spending-clause), Constitution Annotated.
+- [*National Federation of Independent Business v. Sebelius*](https://www.law.cornell.edu/supremecourt/text/11-393), 567 U.S. 519 (2012).
 - U.S. Department of Education, [Frequently asked questions](https://www.ed.gov/about/contact-us/faqs).
 - Pew Charitable Trusts, [How closely are state economies tied to federal spending?](https://www.pew.org/en/research-and-analysis/articles/2016/03/22/how-closely-are-state-economies-tied-to-federal-spending), 2016.
 - Canada, Constitution Act, 1867, [section 91](https://laws-lois.justice.gc.ca/eng/const/section-91.html) and [section 92](https://laws-lois.justice.gc.ca/eng/Const/section-92.html).
 - Switzerland, Federal Constitution, articles 3, 4 and 70; [Federal Languages Act](https://www.fedlex.admin.ch/eli/cc/2009/821/en).
 - Spain, [Constitución Española](https://www.boe.es/eli/es/c/1978/12/27/%281%29), articles 2 and 3 and Title VIII.
-- India, Constitution of India, Seventh Schedule.
+- Supreme Court of India, [Constitution](https://www.sci.gov.in/constitution/), overview of the Seventh Schedule's three legislative lists.

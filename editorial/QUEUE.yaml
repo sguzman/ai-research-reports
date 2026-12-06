@@ -674,13 +674,12 @@ articles:
     profile: academic
     voice: neutral
     completed_work:
-      - initial intake and legacy image-path repair merged
-      - substantive academic rewrite and primary-source additions
-      - excluded unverified illustrations from body while preserving original files
+      - substantive academic rewrite and original asset preservation
+      - additional historical and legal source records added
+      - independent duplicate disposition recorded after four adjacent scope comparisons
     blockers:
-      - remaining legal and historical reference verification and duplicate review pending
-      - publication preview pending
-    next_action: 'Verify remaining references and comparative provisions; assess related regional and imperial reports.'
+      - non-deploying publication preview pending
+    next_action: 'Validate publication projection and HTML before advancing to ready.'
 
   selective-freudian-explanations-in-political-and-media-discourse:
     lifecycle: complete
