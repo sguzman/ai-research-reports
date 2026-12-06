@@ -4,6 +4,10 @@ This is the repository-level operational history of corpus cleanup. It complemen
 
 ## 2026-12-06
 
+### Complex plane cultural history: audit initiated
+
+- Classified ordinary mathematical historical narrative as academic/neutral; not a stylized archive candidate. Companion canvas report has a distinct methodological focus. Moved legacy published metadata to review/draft pending historical, mathematical, source and asset corrections. Original body and assets preserved.
+
 ### Type theory history: production publication verified
 
 - Marginalia PR #7 eliminated hourly polling and pinned the approved canonical source revision. First direct production run 47683637479 succeeded; deployed revision file matches 6aa1ac1401fab4a48f8e2f25b304f829291338dd and article HTML contains expected title and timeline table.
