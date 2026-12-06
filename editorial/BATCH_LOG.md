@@ -4,6 +4,10 @@ This is the repository-level operational history of corpus cleanup. It complemen
 
 ## 2026-12-06
 
+### Complex plane cultural history: bibliographic and duplicate review
+
+- Checked reference identities against historical, journal and publisher records; corrected bibliographic details and recorded independent keep-separate disposition relative to complex-plane-canvas. Final link checks and non-deploying preview remain pending.
+
 ### Complex plane cultural history: audit initiated
 
 - Classified ordinary mathematical historical narrative as academic/neutral; not a stylized archive candidate. Companion canvas report has a distinct methodological focus. Moved legacy published metadata to review/draft pending historical, mathematical, source and asset corrections. Original body and assets preserved.

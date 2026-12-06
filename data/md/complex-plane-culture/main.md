@@ -4,7 +4,7 @@
 
 Complex numbers emerged from algebraic problems before their geometric interpretation became widely accepted. Sixteenth-century work on cubic equations, notably Rafael Bombelli's algebra, demonstrated the usefulness of calculations involving square roots of negative numbers even when the desired solutions were real. Descartes's terminology of imaginary roots reflected an historical distinction, not a mathematical inconsistency.
 
-Euler's eighteenth-century work connected exponential and trigonometric functions. In modern notation, Euler's formula states that exp(iθ) = cos θ + i sin θ. The notation i for the imaginary unit was introduced later than his 1748 *Introductio in analysin infinitorum*. D'Alembert and other mathematicians investigated the roots of polynomials, contributing to the development of the fundamental theorem of algebra.
+Euler's eighteenth-century work connected exponential and trigonometric functions. In modern notation, Euler's formula states that exp(iθ) = cos θ + i sin θ. Euler used the notation i for the imaginary unit in a manuscript presented in 1777, later than his 1748 *Introductio in analysin infinitorum*. D'Alembert and other mathematicians investigated the roots of polynomials, contributing to the development of the fundamental theorem of algebra.
 
 ## Geometric representation
 
@@ -65,17 +65,22 @@ The historical development of complex numbers shows how changes in representatio
 
 The cultural importance of the complex plane lies in these connections between abstraction, representation and application. Its practical success does not resolve philosophical disputes about mathematical existence, but demonstrates the explanatory and computational value of a consistent mathematical extension.
 
+## Related research
+
+The companion report *Complex Analysis as a Universal Canvas* considers complex-analytic methods across mathematical disciplines. Its methodological focus differs from the historical and cultural focus here.
+
 ## References
 
+- MacTutor History of Mathematics, [Leonhard Euler](https://mathshistory.st-andrews.ac.uk/Biographies/Euler/).
 - MacTutor History of Mathematics, [Jean-Robert Argand](https://mathshistory.st-andrews.ac.uk/Biographies/Argand/).
 - MacTutor History of Mathematics, [Caspar Wessel](https://mathshistory.st-andrews.ac.uk/Biographies/Wessel/).
 - MacTutor History of Mathematics, [Rafael Bombelli](https://mathshistory.st-andrews.ac.uk/Biographies/Bombelli/).
 - Ryan Eagan, [A Brief History of Complex Analysis in the 19th Century](https://sites.udel.edu/reagan/2024/02/28/a-brief-history-of-complex-analysis-in-the-19th-century/).
 - Lars V. Ahlfors, *Complex Analysis*, third edition, McGraw-Hill, 1979.
-- [Steinmetz and the Concept of Phasor: A Forgotten Story](https://www.researchgate.net/publication/257810349_Steinmetz_and_the_Concept_of_Phasor_A_Forgotten_Story).
+- A. E. A. de Araújo and D. A. V. Tonidandel, [Steinmetz and the Concept of Phasor: A Forgotten Story](https://doi.org/10.1007/s40313-013-0030-5), *Journal of Control, Automation and Electrical Systems* 24, 388–395 (2013).
 - M.-O. Renou et al., [Quantum theory based on real numbers can be experimentally falsified](https://www.nature.com/articles/s41586-021-04160-4), Nature, 2021.
-- [Experimental test of real quantum theory](https://doi.org/10.1103/PhysRevLett.128.040402), Physical Review Letters, 2022.
-- [Experimental test of real quantum theory](https://doi.org/10.1103/PhysRevLett.128.040403), Physical Review Letters, 2022.
+- [Testing Real Quantum Theory in an Optical Quantum Network](https://doi.org/10.1103/PhysRevLett.128.040402), Physical Review Letters, 2022.
+- [Ruling Out Real-Valued Standard Formalism of Quantum Theory](https://doi.org/10.1103/PhysRevLett.128.040403), Physical Review Letters, 2022.
 - Quanta Magazine, [The Quest to Decode the Mandelbrot Set](https://www.quantamagazine.org/the-quest-to-decode-the-mandelbrot-set-maths-famed-fractal-20240126/), 2024.
-- John Milnor, *Dynamics in One Complex Variable*, third edition, Princeton University Press, 2006.
-- Z. Sun et al., [RotatE: Knowledge Graph Embedding by Relational Rotation in Complex Space](https://openreview.net/forum?id=HkgEQnRqYQ), ICLR, 2019.
+- John Milnor, *Dynamics in One Complex Variable*, third edition, [Princeton University Press](https://press.princeton.edu/books/paperback/9780691124889/dynamics-in-one-complex-variable), 2006.
+- Z. Sun et al., [RotatE: Knowledge Graph Embedding by Relational Rotation in Complex Space](https://arxiv.org/abs/1902.10197), ICLR, 2019.

@@ -652,12 +652,12 @@ articles:
     profile: academic
     voice: neutral
     completed_work:
-      - detailed narrative and section inspection; ordinary mathematical history rather than deliberately stylized writing
-      - companion complex-plane-canvas outline compared; distinct historical versus methodological purpose
+      - historical and mathematical corrections, neutral academic revision and reference consolidation
+      - bibliographic identity checks and independent duplicate assessment recorded
+      - unverified illustration references removed; original assets preserved
     blockers:
-      - historical and scientific source verification, mathematical corrections, asset provenance and rendering pending
-      - formal duplicate review and publication preview pending
-    next_action: 'Revise historical narrative and verify sources, equations and illustrations; record formal duplicate review before readiness.'
+      - final external destination checks and non-deploying Hugo preview pending
+    next_action: 'Verify final reference destinations and preview actual publication projection before readiness.'
 
   report-elite-discourse-and-structural-critique:
     lifecycle: complete
