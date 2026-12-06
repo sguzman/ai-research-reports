@@ -2089,8 +2089,8 @@ packages:
     mechanical_flags: []
   united-states-of-empire:
     title: The United States of Empire
-    lifecycle: review
-    draft: true
+    lifecycle: ready
+    draft: false
     type: report
     editorial_profile: academic
     voice: neutral
