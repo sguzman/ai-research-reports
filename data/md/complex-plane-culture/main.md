@@ -39,7 +39,7 @@ The significance of these methods is representational: complex numbers encode tw
 
 The complex wave function acquired a different role in twentieth-century quantum theory. Standard quantum mechanics represents pure states by rays in a complex Hilbert space. Relative phases influence interference, whereas the global phase of a state vector does not change its physical predictions.
 
-The distinction between complex and real formulations requires care. Renou and colleagues proposed a network test in 2021 that separates standard complex quantum theory from a specified real-Hilbert-space theory under independent-source assumptions. Optical and superconducting experiments published in 2022 tested this distinction. These results constrain particular alternative theories; they do not exclude every representation of complex arithmetic by real coordinates or establish a metaphysical conclusion about numbers.
+The distinction between complex and real formulations requires care. Renou and colleagues proposed a network test in 2021 that separates standard complex quantum theory from a specified real-Hilbert-space theory under independent-source assumptions. Optical and superconducting experiments published in 2022 tested this distinction. These results constrain particular alternative theories; they do not exclude every representation of complex arithmetic by real coordinates or establish a metaphysical conclusion about numbers. In 2026, Barrios Hita and colleagues constructed a real-valued formulation that reproduces standard multipartite quantum predictions by adopting a different composition postulate. This illustrates why the experimental distinction depends on the structural assumptions of the competing theories, rather than on the choice of scalar notation alone.
 
 ## Computation and visual culture
 
@@ -81,6 +81,7 @@ The companion report *Complex Analysis as a Universal Canvas* considers complex-
 - M.-O. Renou et al., [Quantum theory based on real numbers can be experimentally falsified](https://www.nature.com/articles/s41586-021-04160-4), Nature, 2021.
 - [Testing Real Quantum Theory in an Optical Quantum Network](https://doi.org/10.1103/PhysRevLett.128.040402), Physical Review Letters, 2022.
 - [Ruling Out Real-Valued Standard Formalism of Quantum Theory](https://doi.org/10.1103/PhysRevLett.128.040403), Physical Review Letters, 2022.
+- P. Barrios Hita et al., [Quantum Mechanics Based on Real Numbers: A Consistent Description](https://journals.aps.org/prl/abstract/10.1103/4k13-sdjh), Physical Review Letters 136, 240202 (2026).
 - Quanta Magazine, [The Quest to Decode the Mandelbrot Set](https://www.quantamagazine.org/the-quest-to-decode-the-mandelbrot-set-maths-famed-fractal-20240126/), 2024.
 - John Milnor, *Dynamics in One Complex Variable*, third edition, [Princeton University Press](https://press.princeton.edu/books/paperback/9780691124889/dynamics-in-one-complex-variable), 2006.
 - Z. Sun et al., [RotatE: Knowledge Graph Embedding by Relational Rotation in Complex Space](https://arxiv.org/abs/1902.10197), ICLR, 2019.
