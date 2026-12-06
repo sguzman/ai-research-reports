@@ -382,16 +382,15 @@ packages:
     type: posts
     editorial_profile: academic
     voice: neutral
-    duplicate_review: null
+    duplicate_review: reviewed
     has_changelog: true
     asset_files: 2
     legacy_media_files: 0
-    body_bytes: 9779
+    body_bytes: 10331
     h1_count: 1
     local_link_or_image_count: 0
     risk_hints: []
-    mechanical_flags:
-    - duplicate_review_unresolved
+    mechanical_flags: []
   conserving-radicalism:
     title: Conservation of Radicalism and Asymmetric Co-optability
     lifecycle: draft
