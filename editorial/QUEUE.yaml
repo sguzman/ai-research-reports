@@ -680,10 +680,15 @@ articles:
     maintenance: 'Consult changelog; no active editorial work.'
 
   selective-freudian-explanations-in-political-and-media-discourse:
-    lifecycle: complete
-    work_state: queued
+    lifecycle: review
+    work_state: in-progress
     priority: P2
+    profile: academic
+    voice: neutral
+    completed_work:
+      - initial article and metadata audit
+      - opened academic review and retained original body
     blockers:
-      - editorial classification and duplicate review unresolved
-      - substantive source and integrity review pending
-    next_action: 'Separate illustrative cases from measured asymmetry, verify primary quotations and empirical inference, remove unsupported diagnosis, repair diagram and check related reports.'
+      - quotation, source and empirical-inference verification pending
+      - raw diagram repair and duplicate assessment pending
+    next_action: 'Audit primary quotations and empirical studies; revise unsupported generalizations and distinguish evidence from hypotheses.'

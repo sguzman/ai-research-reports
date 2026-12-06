@@ -23,7 +23,7 @@ creator:
 dataset_id: ''
 date: '2026-03-21'
 description: Selective Freudian Explanations in Political and Media Discourse
-draft: false
+draft: true
 edition: '1'
 epub-chapter-level: 0
 epub-cover-image: ''
@@ -120,7 +120,9 @@ sitemap:
   filename: sitemap.xml
   priority: 0
 slug: selective-freudian-explanations-in-political-and-media-discourse
-status: complete
+status: review
+editorial_profile: academic
+voice: neutral
 subject:
 - Politics
 - History
