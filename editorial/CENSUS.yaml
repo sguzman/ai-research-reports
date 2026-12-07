@@ -1830,7 +1830,7 @@ packages:
     - duplicate_review_unresolved
   selective-freudian-explanations-in-political-and-media-discourse:
     title: Selective Freudian Explanations in Political and Media Discourse
-    lifecycle: ready
+    lifecycle: published
     draft: false
     type: report
     editorial_profile: academic
