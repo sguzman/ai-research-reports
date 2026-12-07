@@ -4,6 +4,10 @@ This is the repository-level operational history of corpus cleanup. It complemen
 
 ## 2026-12-06
 
+### December five-article batch: final production publication verified
+
+- Selective Freudian explanations: direct deployment run 47714963189 succeeded after runner queue delay. Exact deployed revision a9134946bc2cbccaff76187f1ce0e8b35dab83ea verified; production HTML includes title, both tables and explicit research limitations, omits raw flowchart, and retains all four previous articles. All five batch deployments have succeeded. Record final article as published and remove from active batch. No further deployment needed for this metadata-only reconciliation. Independent browser inspection and exhaustive source verification remain unperformed.
+
 ### Selective Freudian explanations: publication readiness
 
 - Non-deploying preview run 47710586775 passed, generating 21,733-byte HTML with two tables, expected sections, research limitations and reference destinations. Raw flowchart absent, four earlier publications retained. Preview PR #11 closed without merge. Advance to ready; production verification pending. Independent visual inspection and exhaustive source verification remain unperformed.
